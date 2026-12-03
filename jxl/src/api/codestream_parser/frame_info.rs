@@ -190,6 +190,7 @@ impl FrameInfo {
             frame_header.size_upsampled(),
             frame_header.num_extra_channels as usize,
             effective_nonvisible_samples,
+            level5_limits,
         )?;
 
         if level5_limits
